@@ -1,0 +1,104 @@
+/* === Navbar === */
+.navbar {
+  background: #1877f2;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+  font-size: 20px;
+}
+
+.logout-btn {
+  background: white;
+  color: red;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.logout-btn:hover {
+  background: #f0f2f5;
+}
+
+/* === Container === */
+.container {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+/* === Post Input Box === */
+#postText {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 15px;
+  outline: none;
+}
+#postText:focus {
+  border-color: #1877f2;
+}
+
+button {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+button:hover {
+  background: #165ecb;
+}
+
+/* === Posts === */
+#posts {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.post {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.post .author {
+  font-weight: bold;
+  color: #1877f2;
+  margin-bottom: 8px;
+}
+
+.post .content {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.post .actions {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}
+
+.post .actions span:hover {
+  color: #1877f2;
+}
